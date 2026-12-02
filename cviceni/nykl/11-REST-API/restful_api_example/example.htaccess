@@ -7,8 +7,8 @@ RewriteEngine On
 # zakazani presmerovani pro soubor index.php
 RewriteRule ^index.php - [L]
 
-# zakazani presmerovani pro soubor fullrest_api_bez_htaccess.php
-RewriteRule ^fullrest_api_bez_htaccess.php - [L]
+# zakazani presmerovani pro soubor restful_api_bez_htaccess.php
+RewriteRule ^restful_api_bez_htaccess.php - [L]
 
 
 # pokud existuje dany soubor nebo dany adresar, tak se presmerovani neprovede
@@ -19,8 +19,8 @@ RewriteCond %{REQUEST_FILENAME} !-f
 ################################################
 # REST API
 
-# presmerovani pro REST API - pokud je v URL uvedeno "fullrestapi/",
-# tak se presmeruje na soubor fullrest_api_bez_htaccess.php
+# presmerovani pro REST API - pokud je v URL uvedeno "restfulapi/",
+# tak se presmeruje na soubor restful_api_bez_htaccess.php
 
 # TODO - upravit cestu podle umisteni souboru
-#RewriteRule ^fullrestapi/(.*)$ /../fullrest_api_example/fullrest_api_bez_htaccess.php [L,QSA]
+#RewriteRule ^restfulapi/(.*)$ /../restful_api_example/restful_api_bez_htaccess.php [L,QSA]

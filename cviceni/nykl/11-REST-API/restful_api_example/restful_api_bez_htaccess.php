@@ -1,7 +1,7 @@
 <?php
-// FullREST API bez pouziti .htaccess souboru.
+// RESTful API bez pouziti .htaccess souboru.
 // Zpracovava URL adresy, ktere vypadaji nasledovne:
-// https://localhost/.../fullrest_api_example/fullrest_api.php/endpoint/
+// https://localhost/.../restful_api_example/restful_api.php/endpoint/
 
 
 /////////////////////////////////////////////////////////////////////////
@@ -72,7 +72,7 @@ sendCORSHeaders();
 http_response_code(200);
 echo json_encode(
     array(
-        "msg" => "FullREST API without .htaccess working!",
+        "msg" => "RESTful API without .htaccess working!",
         "method" => $method,
         "uri" => $uri,
         "path_parts" => $pathParts,
