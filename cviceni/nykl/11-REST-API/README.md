@@ -6,7 +6,8 @@
 * Při vypracovávání se Vám může hodit:
     * [HTTP Request Methods](https://www.w3schools.com/tags/ref_httpmethods.asp).
     * [HTTP Status Messages](https://www.w3schools.com/tags/ref_httpmessages.asp).
-    * [Handle CORS and Preflight](https://www.wpeform.io/blog/handle-cors-preflight-php-wordpress/)
+    * [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS). 
+    * [CORS Preflight Request](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS#preflighted_requests).
 
 
 ## 1. úkol - Simple POST REST API
